@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #09090B;
+  --panel: #111114;
+  --surface: #18181D;
+  --ink: #F4F4F5;
+  --muted: #A1A1AA;
+  --accent: #38BDF8;
+  --emerald: #34D399;
+  --amber: #FBBF24;
+  --line: #27272A;
+}
+
+* {
+  box-sizing: border-box;
+  border-color: var(--line);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
